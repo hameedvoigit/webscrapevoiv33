@@ -1,2 +1,2 @@
-# webscrapevoiv33
-VOI SCREEN SCRAPER 33
+# webscrapevoi
+VOI SCREEN SCRAPER
